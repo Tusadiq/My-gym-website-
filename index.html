@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURELIUS | International Private Athletic Club</title>
+  <meta name="description" content="AURELIUS — International Private Athletic Club across Islamabad, London, Dubai, and Geneva. Beyond Fitness. Beyond Limits." />
+  <meta name="theme-color" content="#080809" />
+
+  <!-- Preconnect for speed -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.pexels.com" />
+
+  <!-- Optimized Fonts (async, no render blocking) -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
+  />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+  </noscript>
+
+  <!-- Single merged CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon (inline SVG — no extra request) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23080809'/><text x='50' y='72' font-size='64' font-family='Georgia' fill='%23C8A96E' text-anchor='middle'>A</text></svg>" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-crest"><span>A</span></div>
+      <div class="preloader-brand">AURELIUS</div>
+      <div class="preloader-cities">PRIVATE ATHLETIC CLUB</div>
+      <div class="preloader-bar-wrap"><div class="preloader-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- ============ SCROLL PROGRESS ============ -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="top-sanctuary-bar">
+    <div class="container-wide top-sanctuary-inner">
+      <div class="sanctuary-pills">
+        <span class="mono-label gold">SANCTUARIES:</span>
+        <button type="button" class="sanctuary-pill active" data-city="islamabad" aria-pressed="true">Islamabad F-6</button>
+        <button type="button" class="sanctuary-pill" data-city="london" aria-pressed="false">London Mayfair</button>
+        <button type="button" class="sanctuary-pill" data-city="dubai" aria-pressed="false">Dubai DIFC</button>
+        <button type="button" class="sanctuary-pill" data-city="geneva" aria-pressed="false">Geneva</button>
+      </div>
+      <div class="top-bar-actions">
+        <span class="top-bar-link" id="liveCity">Islamabad — Margalla Enclave</span>
+        <a href="#membership" class="top-bar-link">Explore Membership</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container-wide header-inner">
+      <a href="#home" class="brand-logo" aria-label="Aurelius Home">
+        <div class="brand-monogram"><span>A</span></div>
+        <div class="brand-text">
+          <span class="brand-name">AURELIUS</span>
+          <span class="brand-sub">PRIVATE ATHLETIC CLUB</span>
+        </div>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#facilities" class="nav-link">Facilities</a>
+        <a href="#trainers" class="nav-link">Trainers</a>
+        <a href="#membership" class="nav-link">Membership</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-cta-group">
+        <button type="button" class="btn btn-gold btn-sm" data-open-modal="tour">
+          <span>Book a Tour</span>
+        </button>
+        <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Open Menu" aria-controls="mobileDrawer" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE DRAWER ============ -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true" inert>
+    <div>
+      <div class="drawer-top">
+        <div class="brand-logo">
+          <div class="brand-monogram"><span>A</span></div>
+          <div class="brand-text"><span class="brand-name">AURELIUS</span></div>
+        </div>
+        <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <nav class="drawer-nav" aria-label="Mobile Navigation">
+        <a href="#home" class="drawer-link"><span>Home</span><span class="num">01</span></a>
+        <a href="#about" class="drawer-link"><span>About</span><span class="num">02</span></a>
+        <a href="#facilities" class="drawer-link"><span>Facilities</span><span class="num">03</span></a>
+        <a href="#trainers" class="drawer-link"><span>Trainers</span><span class="num">04</span></a>
+        <a href="#membership" class="drawer-link"><span>Membership</span><span class="num">05</span></a>
+        <a href="#contact" class="drawer-link"><span>Contact</span><span class="num">06</span></a>
+      </nav>
+    </div>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-gold btn-full" data-open-modal="tour"><span>Book a Club Tour</span></button>
+    </div>
+  </aside>
+
+  <main id="main-content">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero-section" id="home">
+      <div class="hero-media-wrap">
+        <img
+          src="https://images.pexels.com/photos/6739958/pexels-photo-6739958.jpeg?auto=compress&cs=tinysrgb&w=1600"
+          alt="Aurelius Architectural Sanctuary"
+          class="hero-bg-image"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-grid-lines"></div>
+
+      <div class="container hero-content">
+        <div class="hero-main">
+          <div class="hero-kicker">
+            <span class="hero-kicker-dot"></span>
+            <span class="hero-kicker-text">ISLAMABAD • LONDON • DUBAI • GENEVA</span>
+          </div>
+          <h1 class="hero-headline">
+            BEYOND FITNESS.<br />
+            <span class="gold-line">BEYOND LIMITS.</span>
+          </h1>
+          <p class="hero-subtitle">
+            An international private athletic sanctuary for those who view health as the ultimate luxury. Architectural training floors, clinical recovery, and reciprocal access across four global capitals.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-gold" data-open-modal="tour">
+              <span>BOOK A PRIVATE TOUR</span>
+            </button>
+            <a href="#membership" class="btn btn-outline">
+              <span>EXPLORE MEMBERSHIP</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-bottom-bar">
+          <div class="hero-stat-item">
+            <span class="hero-stat-label">FLAGSHIP</span>
+            <span class="hero-stat-val">42,000 SQ.FT</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-label">ZONES</span>
+            <span class="hero-stat-val">10 SANCTUARIES</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-label">RATIO</span>
+            <span class="hero-stat-val">1:4 COACHING</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-label">CITIES</span>
+            <span class="hero-stat-val">4 CAPITALS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section-obsidian" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual-composition reveal-up">
+            <div class="about-img-primary">
+              <img src="https://images.pexels.com/photos/40371849/pexels-photo-40371849.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Aurelius Equipment Floor" loading="lazy" decoding="async" width="800" height="1000" />
+            </div>
+            <div class="about-img-secondary">
+              <img src="https://images.pexels.com/photos/23916836/pexels-photo-23916836.png?auto=compress&cs=tinysrgb&w=600" alt="Aurelius Indoor Lap Pool" loading="lazy" decoding="async" width="600" height="600" />
+            </div>
+          </div>
+
+          <div class="reveal-up">
+            <span class="eyebrow">THE AURELIUS CHARTER</span>
+            <h2 class="section-title">An Uncompromising Standard Across <em>Four Global Capitals.</em></h2>
+            <p class="section-subtitle mt-3">
+              Every AURELIUS sanctuary is designed around three non-negotiable principles: strictly capped membership density, equal world-class infrastructure for both male and female athletes, and clinical-grade recovery.
+            </p>
+
+            <div class="about-pillars">
+              <div class="about-pillar">
+                <h3 class="about-pillar-title">Bespoke Architecture</h3>
+                <p class="about-pillar-desc">Hand-selected Nero Marquina marble, acoustic walnut slats, and museum-grade circadian lighting.</p>
+              </div>
+              <div class="about-pillar">
+                <h3 class="about-pillar-title">Equal Sanctuary Wings</h3>
+                <p class="about-pillar-desc">Dedicated Women's Training Sanctuary and Men's Heavy Iron Wing alongside our co-ed flagship arena.</p>
+              </div>
+            </div>
+
+            <div class="btn-row">
+              <a href="#membership" class="btn btn-gold"><span>EXPLORE MEMBERSHIP</span></a>
+              <a href="#facilities" class="btn btn-outline"><span>ALL 10 ZONES</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Counters -->
+        <div class="counters-strip reveal-up">
+          <div class="counter-card">
+            <div class="counter-value-wrap"><span data-counter="42000">0</span><span class="counter-suffix">SQ.FT</span></div>
+            <div class="counter-label">FLAGSHIP FOOTPRINT</div>
+            <p class="counter-sub">Spacious architectural training floors.</p>
+          </div>
+          <div class="counter-card">
+            <div class="counter-value-wrap"><span data-counter="10">0</span></div>
+            <div class="counter-label">SPECIALIZED ZONES</div>
+            <p class="counter-sub">Olympic strength to 25m natatorium.</p>
+          </div>
+          <div class="counter-card">
+            <div class="counter-value-wrap"><span>1:</span><span data-counter="4">0</span></div>
+            <div class="counter-label">COACH-MEMBER RATIO</div>
+            <p class="counter-sub">Bespoke guidance at every stage.</p>
+          </div>
+          <div class="counter-card">
+            <div class="counter-value-wrap"><span data-counter="4">0</span></div>
+            <div class="counter-label">INTERNATIONAL CLUBS</div>
+            <p class="counter-sub">Islamabad • London • Dubai • Geneva</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FACILITIES ============ -->
+    <section class="section section-charcoal" id="facilities">
+      <div class="container">
+        <div class="section-header center reveal-up">
+          <span class="eyebrow">ARCHITECTURAL EXCELLENCE</span>
+          <h2 class="section-title">Ten Specialized <em>Sanctuary Zones.</em></h2>
+          <p class="section-subtitle">From calibrated Olympic strength platforms to our 25-meter ozone-purified indoor swimming pool.</p>
+        </div>
+
+        <div class="facilities-bento-grid">
+          <article class="facility-card wide reveal-up">
+            <div class="facility-img-wrap">
+              <img src="https://images.pexels.com/photos/40371849/pexels-photo-40371849.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Premium Strength Zone" loading="lazy" decoding="async" width="800" height="500" />
+              <span class="facility-zone-badge">ZONE 01 / STRENGTH</span>
+            </div>
+            <div class="facility-body">
+              <h3 class="facility-title">Premium Strength Training Zone</h3>
+              <p class="facility-desc">Bespoke matte-black Eleiko power racks, calibrated competition plates, and biomechanically converged machines.</p>
+              <div class="facility-specs"><span>12 OLYMPIC PLATFORMS</span><span>ELEIKO SWEDEN</span></div>
+            </div>
+          </article>
+
+          <article class="facility-card wide reveal-up">
+            <div class="facility-img-wrap">
+              <img src="https://images.pexels.com/photos/17211446/pexels-photo-17211446.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Advanced Cardio" loading="lazy" decoding="async" width="800" height="500" />
+              <span class="facility-zone-badge">ZONE 02 / CARDIO</span>
+            </div>
+            <div class="facility-body">
+              <h3 class="facility-title">Advanced Cardio Equipment</h3>
+              <p class="facility-desc">Technogym Artis consoles with biometric telemetry, Woodway Curve treadmills, and Wattbike Pro ergometers.</p>
+              <div class="facility-specs"><span>TECHNOGYM ARTIS</span><span>VO2 TELEMETRY</span></div>
+            </div>
+          </article>
+
+          <article class="facility-card reveal-up">
+            <div class="facility-img-wrap">
+              <img src="https://images.pexels.com/photos/14623716/pexels-photo-14623716.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Women's Wing" loading="lazy" decoding="async" width="600" height="800" />
+              <span class="facility-zone-badge">ZONE 03 / WOMEN'S</span>
+            </div>
+            <div class="facility-body">
+              <h3 class="facility-title">Women's Private Wing</h3>
+              <p class="facility-desc">100% private biometric wing for female members with full strength, glute biomechanics, and Reformers.</p>
+              <div class="facility-specs"><span>BIOMETRIC PRIVACY</span><span>FEMALE STAFFED</span></div>
+            </div>
+          </article>
+
+          <article class="facility-card reveal-up">
+            <div class="facility-img-wrap">
+              <img src="https://images.pexels.com/photos/11433060/pexels-photo-11433060.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Men's Wing" loading="lazy" decoding="async" width="600" height="800" />
+              <span class="facility-zone-badge">ZONE 04 / MEN'S</span>
+            </div>
+            <div class="facility-body">
+              <h3 class="facility-title">Men's Heavy Iron Wing</h3>
+              <p class="facility-desc">Heavy-iron strength chamber with 80kg dumbbell racks, powerlifting monoliths, and striking bags.</p>
+              <div class="facility-specs"><span>HEAVY IRON</span><span>UP TO 80KG</span></div>
+            </div>
+          </article>
+
+          <article class="facility-card reveal-up">
+            <div class="facility-img-wrap">
+              <img src="https://images.pexels.com/photos/14859259/pexels-photo-14859259.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Luxury Locker" loading="lazy" decoding="async" width="600" height="800" />
+              <span class="facility-zone-badge">ZONE 05 / DRESSING</span>
+            </div>
+            <div class="facility-body">
+              <h3 class="facility-title">Luxury Locker Rooms</h3>
+              <p class="facility-desc">Heated marble floors, private dressing suites, rainfall showers, and Dyson grooming bars.</p>
+              <div class="facility-specs"><span>OVERNIGHT VALET</span><span>MARBLE SUITES</span></div>
+            </div>
+          </article>
+
+          <article class="facility-card reveal-up">
+            <div class="facility-img-wrap">
+              <img src="https://images.pexels.com/photos/37816601/pexels-photo-37816601.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Spa Recovery" loading="lazy" decoding="async" width="600" height="800" />
+              <span class="facility-zone-badge">ZONE 06 / THERMAL SPA</span>
+            </div>
+            <div class="facility-body">
+              <h3 class="facility-title">Spa & Recovery Facilities</h3>
+              <p class="facility-desc">Finnish cedar saunas, eucalyptus steam hammams, cold plunge pools, and cryotherapy chambers.</p>
+              <div class="facility-specs"><span>CRYO & SAUNA</span><span>HYDROTHERAPY</span></div>
+            </div>
+          </article>
+
+          <article class="facility-card wide reveal-up">
+            <div class="facility-img-wrap">
+              <img src="https://images.pexels.com/photos/23916836/pexels-photo-23916836.png?auto=compress&cs=tinysrgb&w=800" alt="Indoor Pool" loading="lazy" decoding="async" width="800" height="500" />
+              <span class="facility-zone-badge">ZONE 07 / NATATORIUM</span>
+            </div>
+            <div class="facility-body">
+              <h3 class="facility-title">Indoor Swimming Pool</h3>
+              <p class="facility-desc">25-meter heated black-basalt indoor lap pool purified with UV and nascent oxygen.</p>
+              <div class="facility-specs"><span>25M LAP POOL</span><span>OZONE PURIFIED</span></div>
+            </div>
+          </article>
+
+          <article class="facility-card reveal-up">
+            <div class="facility-img-wrap">
+              <img src="https://images.pexels.com/photos/35553893/pexels-photo-35553893.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Yoga Studio" loading="lazy" decoding="async" width="600" height="800" />
+              <span class="facility-zone-badge">ZONE 08 / ATELIER</span>
+            </div>
+            <div class="facility-body">
+              <h3 class="facility-title">Yoga & Pilates Studio</h3>
+              <p class="facility-desc">Custom walnut Merrithew Reformer machines, Cadillac towers, and far-infrared heated Vinyasa studios.</p>
+              <div class="facility-specs"><span>MERRITHEW</span><span>INFRARED HEAT</span></div>
+            </div>
+          </article>
+
+          <article class="facility-card reveal-up">
+            <div class="facility-img-wrap">
+              <img src="https://images.pexels.com/photos/35306851/pexels-photo-35306851.jpeg?auto=compress&cs=tinysrgb&w=600" alt="PT Rooms" loading="lazy" decoding="async" width="600" height="800" />
+              <span class="facility-zone-badge">ZONE 09 / PRIVATE PT</span>
+            </div>
+            <div class="facility-body">
+              <h3 class="facility-title">Personal Training Rooms</h3>
+              <p class="facility-desc">Enclosed, sound-isolated VIP personal training suites for 100% private 1-on-1 coaching.</p>
+              <div class="facility-specs"><span>ENCLOSED VIP</span><span>100% PRIVATE</span></div>
+            </div>
+          </article>
+
+          <article class="facility-card wide reveal-up">
+            <div class="facility-img-wrap">
+              <img src="https://images.pexels.com/photos/14859259/pexels-photo-14859259.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Executive Lounge" loading="lazy" decoding="async" width="800" height="500" />
+              <span class="facility-zone-badge">ZONE 10 / EXECUTIVE</span>
+            </div>
+            <div class="facility-body">
+              <h3 class="facility-title">Private Executive Lounge</h3>
+              <p class="facility-desc">Members-only cigar lounge, organic juice bar, and business booths with encrypted Wi-Fi.</p>
+              <div class="facility-specs"><span>MEMBERS ONLY</span><span>24/7 ACCESS</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRAINERS ============ -->
+    <section class="section section-obsidian" id="trainers">
+      <div class="container">
+        <div class="section-header split reveal-up">
+          <div>
+            <span class="eyebrow">MASTER COACHES</span>
+            <h2 class="section-title">World-Class <em>Practitioners.</em></h2>
+          </div>
+          <p class="section-subtitle">Olympic-level expertise, clinical precision, and discreet personal guidance.</p>
+        </div>
+
+        <div class="trainers-grid">
+          <article class="trainer-card reveal-up">
+            <div class="trainer-photo-wrap">
+              <img src="https://images.pexels.com/photos/15471306/pexels-photo-15471306.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Coach Hassan" loading="lazy" decoding="async" width="600" height="760" />
+              <div class="trainer-badge-top">
+                <span class="trainer-role-tag">STRENGTH & CONDITIONING</span>
+                <span class="trainer-exp-tag">14 YRS</span>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3 class="trainer-name">Hassan Al-Rashid</h3>
+              <span class="trainer-spec-label">HEAD OF OLYMPIC STRENGTH</span>
+              <p class="trainer-bio">Former national powerlifting coach. Specializes in periodized strength programs for executives.</p>
+            </div>
+          </article>
+
+          <article class="trainer-card reveal-up">
+            <div class="trainer-photo-wrap">
+              <img src="https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Coach Ayesha" loading="lazy" decoding="async" width="600" height="760" />
+              <div class="trainer-badge-top">
+                <span class="trainer-role-tag">WOMEN'S PERFORMANCE</span>
+                <span class="trainer-exp-tag">11 YRS</span>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3 class="trainer-name">Ayesha Karim</h3>
+              <span class="trainer-spec-label">DIRECTOR, WOMEN'S SANCTUARY</span>
+              <p class="trainer-bio">Precision biomechanics and pre/postnatal strength specialist with Swiss clinical certification.</p>
+            </div>
+          </article>
+
+          <article class="trainer-card reveal-up">
+            <div class="trainer-photo-wrap">
+              <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Coach Daniel" loading="lazy" decoding="async" width="600" height="760" />
+              <div class="trainer-badge-top">
+                <span class="trainer-role-tag">LONGEVITY & RECOVERY</span>
+                <span class="trainer-exp-tag">16 YRS</span>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3 class="trainer-name">Daniel Voss</h3>
+              <span class="trainer-spec-label">HEAD OF CLINICAL LONGEVITY</span>
+              <p class="trainer-bio">Swiss-trained exercise physiologist. Leads biomarker diagnostics and hypoxic altitude protocols.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MEMBERSHIP ============ -->
+    <section class="section section-charcoal" id="membership">
+      <div class="container">
+        <div class="section-header center reveal-up">
+          <span class="eyebrow">MEMBERSHIP TIERS</span>
+          <h2 class="section-title">Four Paths to <em>Sovereign Access.</em></h2>
+          <p class="section-subtitle">Strictly capped membership density. Every tier includes full sanctuary infrastructure access.</p>
+        </div>
+
+        <div class="membership-grid">
+          <article class="membership-card reveal-up">
+            <span class="tier-index">TIER 01</span>
+            <h3 class="tier-name">ESSENTIAL</h3>
+            <p class="tier-tagline">Core access for the discerning local member.</p>
+            <div class="tier-pricing-box">
+              <span class="price-label">INITIATION FEE</span>
+              <span class="price-placeholder">PKR 250,000</span>
+              <span class="price-label">MONTHLY</span>
+              <span class="price-placeholder">PKR 35,000</span>
+            </div>
+            <ul class="tier-benefits-list">
+              <li>Full gym floor access (daytime)</li>
+              <li>Group class access</li>
+              <li>Locker & shower suite</li>
+              <li>Standard PT booking</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-full" data-open-modal="tour"><span>INQUIRE</span></button>
+          </article>
+
+          <article class="membership-card featured reveal-up">
+            <span class="tier-index">TIER 02</span>
+            <h3 class="tier-name">PREMIUM</h3>
+            <p class="tier-tagline">Full sanctuary access with priority booking.</p>
+            <div class="tier-pricing-box">
+              <span class="price-label">INITIATION FEE</span>
+              <span class="price-placeholder">PKR 450,000</span>
+              <span class="price-label">MONTHLY</span>
+              <span class="price-placeholder">PKR 65,000</span>
+            </div>
+            <ul class="tier-benefits-list">
+              <li>All 10 zones access</li>
+              <li>Spa & pool included</li>
+              <li>Priority PT booking</li>
+              <li>Guest pass (2/month)</li>
+            </ul>
+            <button type="button" class="btn btn-gold btn-full" data-open-modal="tour"><span>INQUIRE</span></button>
+          </article>
+
+          <article class="membership-card reveal-up">
+            <span class="tier-index">TIER 03</span>
+            <h3 class="tier-name">ELITE</h3>
+            <p class="tier-tagline">International passport with all four sanctuaries.</p>
+            <div class="tier-pricing-box">
+              <span class="price-label">INITIATION FEE</span>
+              <span class="price-placeholder">PKR 850,000</span>
+              <span class="price-label">MONTHLY</span>
+              <span class="price-placeholder">PKR 120,000</span>
+            </div>
+            <ul class="tier-benefits-list">
+              <li>Reciprocal access — all 4 clubs</li>
+              <li>Private PT suite priority</li>
+              <li>Concierge service</li>
+              <li>Guest pass (6/month)</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-full" data-open-modal="tour"><span>INQUIRE</span></button>
+          </article>
+
+          <article class="membership-card reveal-up">
+            <span class="tier-index">TIER 04</span>
+            <h3 class="tier-name">PRIVATE</h3>
+            <p class="tier-tagline">Sovereign 24/7 access, invitation only.</p>
+            <div class="tier-pricing-box">
+              <span class="price-label">INITIATION FEE</span>
+              <span class="price-placeholder">By Invitation</span>
+              <span class="price-label">MONTHLY</span>
+              <span class="price-placeholder">By Invitation</span>
+            </div>
+            <ul class="tier-benefits-list">
+              <li>24/7 private access</li>
+              <li>Dedicated coach & nutritionist</li>
+              <li>Private PT suite</li>
+              <li>All concierge services</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-full" data-open-modal="tour"><span>REQUEST INVITATION</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-obsidian" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="inquiry-form-card reveal-up">
+            <span class="eyebrow">PRIVATE CONCIERGE DESK</span>
+            <h2 class="section-title" style="font-size:2rem;margin-bottom:1.5rem;">Membership Inquiry</h2>
+
+            <form class="luxury-inquiry-form" id="inquiryForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="cName">Full Name *</label>
+                  <input type="text" id="cName" name="fullName" class="form-control" placeholder="Enter your full name" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cEmail">Private Email *</label>
+                  <input type="email" id="cEmail" name="email" class="form-control" placeholder="name@domain.com" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="cPhone">Phone / WhatsApp *</label>
+                  <input type="tel" id="cPhone" name="phone" class="form-control" placeholder="+92 / +44 / +971 / +41" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cSanctuary">Sanctuary Location</label>
+                  <select id="cSanctuary" name="sanctuary" class="form-control">
+                    <option value="islamabad">Islamabad — Margalla Enclave</option>
+                    <option value="london">London — Mayfair</option>
+                    <option value="dubai">Dubai — DIFC</option>
+                    <option value="geneva">Geneva — Rue du Rhône</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cMsg">Bespoke Requirements</label>
+                <textarea id="cMsg" name="notes" class="form-control" placeholder="Tell us about your fitness goals..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-gold btn-full"><span>SUBMIT INQUIRY</span></button>
+            </form>
+          </div>
+
+          <div class="contact-info-column reveal-up">
+            <div class="concierge-direct-card">
+              <span class="eyebrow">DIRECT CONTACT</span>
+              <h3 style="font-family:var(--font-display);font-size:1.75rem;" id="contactCity">Islamabad — Margalla Enclave</h3>
+              <div class="contact-detail-list">
+                <div class="contact-detail-item">
+                  <span class="mono-label">ADDRESS</span>
+                  <p id="contactAddress">Plot 14, Street 4, Sector F-6/3, Islamabad</p>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="mono-label">PHONE</span>
+                  <p class="gold" id="contactPhone">+92 (51) 890-4400</p>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="mono-label">EMAIL</span>
+                  <p id="contactEmail">concierge@aureliusclub.com</p>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="mono-label">HOURS</span>
+                  <p id="contactHours">Mon–Sun: 05:30 – 23:30</p>
+                </div>
+              </div>
+
+              <div class="btn-row mt-3">
+                <a href="https://wa.me/923008504400?text=Hello%20Aurelius%20Concierge" target="_blank" rel="noopener" class="whatsapp-btn">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                  <span>WHATSAPP INQUIRY</span>
+                </a>
+                <button type="button" class="btn btn-gold" data-open-modal="tour"><span>BOOK A TOUR</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div>
+          <a href="#home" class="brand-logo">
+            <div class="brand-monogram"><span>A</span></div>
+            <div class="brand-text">
+              <span class="brand-name">AURELIUS</span>
+              <span class="brand-sub">PRIVATE ATHLETIC CLUB</span>
+            </div>
+          </a>
+          <p class="footer-tagline">Beyond Fitness. Beyond Limits. An elevated fitness experience for those who expect more.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">EXPERIENCE</h4>
+          <ul class="footer-links">
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#facilities">10 Zones</a></li>
+            <li><a href="#trainers">Coaches</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">PRIVATE TOUR</h4>
+          <button type="button" class="btn btn-gold btn-full" data-open-modal="tour">
+            <span>BOOK A CLUB TOUR</span>
+          </button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AURELIUS INTERNATIONAL ATHLETIC CLUB. ALL RIGHTS RESERVED.</span>
+        <span>ISLAMABAD • LONDON • DUBAI • GENEVA</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL ============ -->
+  <div class="luxury-modal-backdrop" id="tourModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="luxury-modal">
+      <button type="button" class="modal-close-btn" id="closeModalBtn" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <span class="eyebrow">PRIVATE CONCIERGE</span>
+      <h3 class="section-title" style="font-size:2rem;margin-bottom:0.5rem;">Book a Club Tour</h3>
+      <p class="modal-subtitle">Experience our architectural training zones in person.</p>
+      <form class="luxury-inquiry-form" id="tourForm">
+        <div class="form-group">
+          <label class="form-label" for="tourName">Full Name *</label>
+          <input type="text" id="tourName" name="fullName" class="form-control" autocomplete="name" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="tourPhone">Phone *</label>
+            <input type="tel" id="tourPhone" name="phone" class="form-control" autocomplete="tel" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="tourEmail">Email *</label>
+            <input type="email" id="tourEmail" name="email" class="form-control" autocomplete="email" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-gold btn-full"><span>CONFIRM APPOINTMENT</span></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============ TOAST ============ -->
+  <div class="luxury-toast" id="toast" role="status" aria-live="polite">
+    <span id="toastText">Inquiry received.</span>
+  </div>
+
+  <!-- Single merged JS -->
+  <script src="script.js" defer></script>
+</body>
+</html>
